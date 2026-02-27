@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LoL Match History</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="debug-api-counters">Riot API: 0 | Firebase API: 0</div>
+    <main class="container">
+      <header class="summary summary-tight">
+        <div>
+          <h1>League Match History</h1>
+          <p class="hint">Use Riot ID format: <code>GameName#TagLine</code></p>
+        </div>
+        <a class="panel-button" href="index.html">Home</a>
+      </header>
+
+      <form id="lookup-form">
+        <input id="username" name="username" type="text" placeholder="PlayerName#NA1" required />
+        <select id="region" name="region">
+          <option value="americas">americas</option>
+          <option value="europe">europe</option>
+          <option value="asia">asia</option>
+          <option value="sea">sea</option>
+        </select>
+      </form>
+
+      <section id="result"></section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
